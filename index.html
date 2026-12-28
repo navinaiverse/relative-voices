@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="ta"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>அமுதா அண்ணி வாய்ஸ்</title>
 <meta name="claude:search" content="A soft, minimal voice card page for one relative, for a child to learn her voice. Each question sits in a white rounded card with a small play button and a voice-note style waveform track that fills as it plays, like a WhatsApp voice note.">
-<link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@500;600;700&family=Noto+Sans+Tamil:wght@500;600&display=swap" rel="stylesheet">
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#f6874a"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@500;600;700&family=Noto+Sans+Tamil:wght@500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ececee,#141416);--card:light-dark(#fff,#1f1f22);--ink:light-dark(#1b1b1f,#f2f2f4);--sub:light-dark(#8a8a93,#9a9aa3);--acc:#f6874a;--teal:#5ccfb3;--bar:light-dark(#dcdce2,#3a3a40)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -41,4 +41,4 @@ a.ontimeupdate=()=>{if(cur<0||!a.duration)return;const r=a.currentTime/a.duratio
 a.onended=()=>{const i=cur;reset(i);cur=-1;if(queue.length)start(queue.shift())};
 list.addEventListener('click',e=>{const n=e.target.closest('.note');if(!n)return;const i=+n.dataset.i;queue=[];if(i===cur&&!a.paused){a.pause();reset(i);cur=-1}else start(i)});
 document.getElementById('all').onclick=()=>{queue=D.map((_,i)=>i);start(queue.shift())};
-}</script></body></html>
+}</script><script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js')</script></body></html>
