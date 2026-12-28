@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="ta"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Amudha Anni's voice</title>
+<meta name="claude:search" content="A child-friendly voice card for one relative. It shows her name, a list of questions she asks, and a big play button under each that plays her voice for that question. Like a talking flashcard or voice recognition game for kids.">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Thambi+2:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff6e8,#1c1410);--card:light-dark(#ffffff,#2a1f19);--ink:light-dark(#2b1a10,#fbeee0);--acc:#e8572a;--sub:light-dark(#7a5a44,#cdb39c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Baloo Thambi 2",system-ui,sans-serif}
+header{background:var(--acc);color:#fff;padding:36px 20px 44px;text-align:center}
+.av{width:110px;height:110px;border-radius:50%;background:#ffd84a;color:#7a2d10;display:grid;place-items:center;font-size:52px;font-weight:700;margin:0 auto 12px}
+h1{margin:0;font-size:44px;line-height:1.05}
+header p{margin:6px 0 0;opacity:.9}
+.all{margin-top:16px;background:#fff;color:var(--acc);border:0;border-radius:999px;padding:10px 22px;font:700 17px inherit;font-family:inherit;min-height:44px}
+ol{list-style:none;margin:-22px auto 40px;padding:0 16px;max-width:640px;display:grid;gap:14px}
+li{background:var(--card);border-radius:20px;padding:18px;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;align-items:center;box-shadow:0 2px 0 rgba(0,0,0,.06)}
+.n{width:36px;height:36px;border-radius:50%;background:#ffd84a;color:#7a2d10;display:grid;place-items:center;font-weight:700}
+.q{margin:0;font-size:20px;font-weight:500}
+.play{grid-column:1/-1;justify-self:center;width:72px;height:72px;border-radius:50%;border:0;background:var(--acc);display:grid;place-items:center;cursor:pointer}
+.play svg{width:34px;fill:#fff}
+.play.on{background:#2a9d5c}
+.play:focus-visible,.all:focus-visible{outline:3px solid #ffd84a;outline-offset:3px}
+small{display:block;text-align:center;color:var(--sub);padding:0 16px 30px}
+</style></head><body>
+<header><div class="av">அ</div><h1>அமுதா அண்ணி</h1><p>அண்ணி குரல்ல கேள்விகள்</p><button class="all" id="all">எல்லாம் play பண்ணு</button></header>
+<ol><li><span class="n">1</span><p class="q">கேள்வி 1</p><button class="play" data-i="0" aria-label="கேள்வி 1 play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></li><li><span class="n">2</span><p class="q">கேள்வி 2</p><button class="play" data-i="1" aria-label="கேள்வி 2 play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></li><li><span class="n">3</span><p class="q">கேள்வி 3</p><button class="play" data-i="2" aria-label="கேள்வி 3 play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></li><li><span class="n">4</span><p class="q">கேள்வி 4</p><button class="play" data-i="3" aria-label="கேள்வி 4 play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></li><li><span class="n">5</span><p class="q">கேள்வி 5</p><button class="play" data-i="4" aria-label="கேள்வி 5 play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></li><li><span class="n">6</span><p class="q">கேள்வி 6</p><button class="play" data-i="5" aria-label="கேள்வி 6 play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></li><li><span class="n">7</span><p class="q">கேள்வி 7</p><button class="play" data-i="6" aria-label="கேள்வி 7 play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></li><li><span class="n">8</span><p class="q">கேள்வி 8</p><button class="play" data-i="7" aria-label="கேள்வி 8 play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></li><li><span class="n">9</span><p class="q">கேள்வி 9</p><button class="play" data-i="8" aria-label="கேள்வி 9 play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></li><li><span class="n">10</span><p class="q">கேள்வி 10</p><button class="play" data-i="9" aria-label="கேள்வி 10 play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></li><li><span class="n">11</span><p class="q">கேள்வி 11</p><button class="play" data-i="10" aria-label="கேள்வி 11 play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></li></ol>
+<small>கேள்விகளின் வார்த்தைகள் இன்னும் சேர்க்கப்படல</small>
+<script>{
+const src=Array.from({length:11},(_,i)=>'amudha-anni/clip'+String(i+1).padStart(2,'0')+'.mp3');
+const a=new Audio();let cur=null,queue=[];
+const btns=[...document.querySelectorAll('.play')];
+const off=()=>btns.forEach(b=>b.classList.remove('on'));
+function play(i){off();cur=i;a.src=src[i];btns[i].classList.add('on');a.play().catch(()=>off())}
+a.onended=()=>{off();if(queue.length)play(queue.shift())};
+btns.forEach(b=>b.onclick=()=>{queue=[];play(+b.dataset.i)});
+document.getElementById('all').onclick=()=>{queue=src.map((_,i)=>i);play(queue.shift())};
+}</script></body></html>
