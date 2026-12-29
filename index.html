@@ -26,7 +26,7 @@ li.on .pb{background:var(--acc)}
 .t{flex:none;font-size:13px;color:var(--sub);width:34px;text-align:right;font-variant-numeric:tabular-nums}
 .adm{background:var(--card);border-radius:22px;padding:18px 16px;box-shadow:0 6px 18px rgba(30,30,60,.06);display:grid;gap:14px}
 .adm h2{margin:0;font-size:15px}.adm p{margin:0;color:var(--sub);font-size:14px}
-.stats{display:grid;gap:10px}.stats div{background:var(--bg);border-radius:16px;padding:12px}.stats b{display:block;font-size:26px}.stats span{color:var(--sub);font-size:13px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}.stats div{background:var(--bg);border-radius:16px;padding:12px}.stats b{display:block;font-size:26px}.stats span{color:var(--sub);font-size:13px}
 .btn{min-height:44px;border:0;border-radius:14px;padding:0 16px;font:inherit;font-weight:700;background:var(--acc);color:#fff;cursor:pointer}.btn.alt{background:var(--bg);color:var(--ink)}
 .adm a{color:var(--acc);font-weight:700}
 .empty{background:var(--card);border-radius:22px;padding:28px 20px;text-align:center;color:var(--sub)}
@@ -68,16 +68,16 @@ function start(i){reset(cur);cur=i;a.src=P.c[i].s;el(i).classList.add('on');el(i
 a.ontimeupdate=()=>{if(cur<0||!a.duration||!el(cur))return;const r=a.currentTime/a.duration,bs=el(cur).querySelectorAll('.wave i');bs.forEach((b,k)=>b.classList.toggle('f',k/bs.length<r));el(cur).querySelector('.t').textContent=fmt(Math.floor(a.currentTime))};
 a.onended=()=>{reset(cur);cur=-1};
 $('body').addEventListener('click',e=>{const n=e.target.closest('.note');if(!n)return;const i=+n.dataset.i;if(i===cur&&!a.paused){a.pause();reset(i);cur=-1}else start(i)});
-const GC='';/* GoatCounter site code, e.g. 'relativevoices' */
-const mine=()=>{try{return localStorage.getItem('rv-mine')==='1'}catch(e){return false}};
-if(GC&&!mine()){const g=document.createElement('script');g.async=true;g.src='https://gc.zgo.at/count.js';g.dataset.goatcounter='https://'+GC+'.goatcounter.com/count';document.head.appendChild(g)}
-function admin(){document.title='Admin';$('h').textContent='Admin';document.querySelectorAll('nav a[data-id]').forEach(x=>x.classList.remove('cur'));open(false);scrollTo(0,0);
-const m=mine();
-$('body').innerHTML=`<div class="adm"><h2>இந்த phone</h2><p>${m?'இது உங்க phone-னு குறிச்சிருக்கு. இதுல திறக்குறது எண்ணப்படாது.':'இந்த phone-ல திறக்குறதும் எண்ணப்படுது.'}</p><button class="btn ${m?'alt':''}" id="tg">${m?'இது என் phone இல்ல':'இது என் phone'}</button></div>
-<div class="adm" style="margin-top:12px"><h2>Visitors</h2>${GC?`<div class="stats"><div><b id="vu">…</b><span>Unique people</span></div></div><p>மொத்த visits (திரும்ப வந்ததும் சேர்த்து) <a href="https://${GC}.goatcounter.com" target="_blank" rel="noopener">GoatCounter dashboard</a>-ல தெரியும்.</p>`:'<p>GoatCounter code இன்னும் சேர்க்கல.</p>'}<p>GitHub-ல இருக்கிற site-ல திறக்குறது மட்டும் எண்ணப்படும், claude.ai link-ல இல்ல.</p></div>`;
-$('tg').onclick=()=>{try{if(mine()){localStorage.removeItem('rv-mine');localStorage.removeItem('skipgc')}else{localStorage.setItem('rv-mine','1');localStorage.setItem('skipgc','t')}}catch(e){}admin()};
-if(GC){const put=(i,v)=>{const e=$(i);if(e)e.textContent=v};
-fetch('https://'+GC+'.goatcounter.com/counter/TOTAL.json').then(r=>r.ok?r.json():Promise.reject()).then(j=>{put('vu',String(j.count??'?'))}).catch(()=>put('vu','?'))}}
+/* visitor counter: abacus.jasoncameron.dev, same free service as the Alpha and Oxford Friends sites (counts only, no account) */
+const CNT='https://abacus.jasoncameron.dev/',NS='relativevoices-navinaiverse/';
+const counter=(n,up)=>fetch(CNT+(up?'hit/':'get/')+NS+n,{cache:'no-store'}).then(r=>{if(r.status===404)return{value:0};if(!r.ok)throw 0;return r.json()}).then(j=>(j&&j.value)||0);
+const mine=()=>{try{return localStorage.getItem('rvAdminDevice')==='1'}catch(e){return false}};
+if(location.hash!=='#admin'){try{if(!mine()){if(!sessionStorage.getItem('rvVisit')){sessionStorage.setItem('rvVisit','1');counter('visits',true).catch(()=>{})}if(!localStorage.getItem('rvSeen')){localStorage.setItem('rvSeen','1');counter('people',true).catch(()=>{})}}}catch(e){}}
+function admin(){try{localStorage.setItem('rvAdminDevice','1')}catch(e){}
+document.title='Admin';$('h').textContent='Admin';document.querySelectorAll('nav a[data-id]').forEach(x=>x.classList.remove('cur'));open(false);scrollTo(0,0);
+$('body').innerHTML=`<div class="adm"><h2>Visitors</h2><div class="stats"><div><b id="vp">…</b><span>People</span></div><div><b id="vv">…</b><span>Visits</span></div></div><p>People = வேற வேற phones. Visits = எத்தனை தடவை திறந்தாங்க. இந்த phone-ல Admin திறந்ததால, இந்த phone எண்ணப்படாது.</p></div>`;
+const put=(i,v)=>{const x=$(i);if(x)x.textContent=String(v)};
+counter('people').then(n=>put('vp',n)).catch(()=>put('vp','–'));counter('visits').then(n=>put('vv',n)).catch(()=>put('vv','–'))}
 let taps=0,tt;$('h').addEventListener('click',()=>{taps++;clearTimeout(tt);tt=setTimeout(()=>taps=0,1500);if(taps>=5){taps=0;location.hash='admin'}});
 function show(){a.pause();cur=-1;const id=location.hash.slice(1);if(id==='admin')return admin();P=ALL.find(p=>p.id===id)||D.find(p=>p.c.length)||D[0];
 document.title=P.n;$('h').textContent=P.n;

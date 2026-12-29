@@ -12,4 +12,4 @@ Voice cards so a child can learn to recognise each relative's voice. Each person
 5 clips in general/: lift "Please close the door / கதவை மூடவும்", "Thank you for closing the door", "You have reached the ground floor" (ElevenLabs voice Vanishree), keerai seller call (voice Vennila) and flower seller call (voice Yazhini), made with ElevenLabs eleven_v4 on 29 Dec 2026.
 
 ## Admin screen
-Tap the page title 5 times (or open #admin). "இது என் phone" marks this phone so its visits aren't counted. Visitor counting uses GoatCounter: put the site code in `const GC=''` in index.html. Counting works on the GitHub-hosted site, not inside the claude.ai page.
+Tap the page title 5 times (or open #admin). Opening Admin marks that phone so its visits are never counted. People (different phones) and Visits are counted with the free abacus.jasoncameron.dev counter, the same one the Alpha and Oxford Friends sites use. Counting works on the GitHub-hosted site, not inside the claude.ai page.
