@@ -6,3 +6,6 @@ Voice cards so a child can learn to recognise each relative's voice. Each person
 
 ## Animal sounds
 13 sounds in animals/ (tiger, lion, elephant, cat, dog, horse, goat, donkey, hen, cow, crow, owl, peacock), made with ElevenLabs sound effects (eleven_text_to_sound_v3) on 29 Dec 2026, then volume-levelled. Tap "Animal sounds" in the menu to open the page.
+
+## General sounds
+5 clips in general/: lift "Please close the door / கதவை மூடவும்", "Thank you for closing the door", "You have reached the ground floor" (ElevenLabs voice Vanishree), keerai seller call (voice Vennila) and flower seller call (voice Yazhini), made with ElevenLabs eleven_v4 on 29 Dec 2026.
