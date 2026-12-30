@@ -11,14 +11,11 @@ Voice cards so a child can learn to recognise each relative's voice. Each person
 ## Vehicle sounds
 9 vehicles in vehicles/, one sound each: bus and lorry (riding), train (horn), aeroplane (take-off), auto and motorbike (riding), ambulance (siren), helicopter (flying), cycle (bell).
 
-## Birds, Nature, Instruments, Street, Home and Body sounds
-27 more clips in sounds/<section>/, real recordings from Envato Elements licensed for the "Relative Voices" project on 30 Dec 2026, trimmed and volume-levelled:
+## Birds, Nature and Instruments
+14 more clips in sounds/<section>/, real recordings from Envato Elements licensed for the "Relative Voices" project on 30 Dec 2026, trimmed and volume-levelled:
 - Birds: koel, parrot, pigeon, sparrow, woodpecker
 - Nature: rain, thunder, wind, sea waves, river
 - Instruments: mridangam, flute, temple bell, drums (melam)
-- Street: school bell, ice cream cart bell, police whistle
-- Home: door bell, mixie, phone ring, door knock, water tap
-- Body: clapping, sneeze, laughing, baby crying, finger snap
 
 ## General sounds
 5 clips in general/: lift "Please close the door / கதவை மூடவும்", "Thank you for closing the door", "You have reached the ground floor" (ElevenLabs voice Vanishree), keerai seller call (voice Vennila) and flower seller call (voice Yazhini), made with ElevenLabs eleven_v4 on 29 Dec 2026.
