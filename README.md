@@ -6,7 +6,10 @@ Voice cards so a child can learn to recognise each relative's voice. Each person
 - alex-anna/: Alex anna (10 clips)
 
 ## Animal sounds
-13 sounds in animals/ (tiger, lion, elephant, cat, dog, horse, goat, donkey, hen, cow, crow, owl, peacock), made with ElevenLabs sound effects (eleven_text_to_sound_v3) on 29 Dec 2026, then volume-levelled. Tap "Animal sounds" in the menu to open the page.
+13 sounds in animals/ (tiger, lion, elephant, cat, dog, horse, goat, donkey, hen, cow, crow, owl, peacock): real recordings from Envato Elements sound effects, licensed for the "Relative Voices" project on 30 Dec 2026, trimmed and volume-levelled. Tap "Animal sounds" in the menu to open the page.
+
+## Vehicle sounds
+10 sounds in vehicles/ (bus, lorry, train, aeroplane take-off, auto, motorbike, ambulance, ship, helicopter, cycle bell): real recordings from Envato Elements, licensed for the "Relative Voices" project on 30 Dec 2026, trimmed and volume-levelled. Tap "Vehicle sounds" in the menu.
 
 ## General sounds
 5 clips in general/: lift "Please close the door / கதவை மூடவும்", "Thank you for closing the door", "You have reached the ground floor" (ElevenLabs voice Vanishree), keerai seller call (voice Vennila) and flower seller call (voice Yazhini), made with ElevenLabs eleven_v4 on 29 Dec 2026.
