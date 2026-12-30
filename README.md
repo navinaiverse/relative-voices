@@ -6,7 +6,7 @@ Voice cards so a child can learn to recognise each relative's voice. Each person
 - alex-anna/: Alex anna (10 clips)
 
 ## Animals
-"Animals · மிருகங்கள்" section: 13 sounds in animals-real/ (tiger, lion, elephant, cat, dog, horse, goat, donkey, hen, cow, crow, owl, peacock): real recordings from Envato Elements sound effects, licensed for the "Relative Voices" project on 30 Dec 2026, trimmed and volume-levelled. Tap "Animals" in the menu to open the page.
+"Animals · மிருகங்கள்" section: 16 clips in animals-v3/ (tiger 1 and 2, lion 1 and 2, elephant, cat 1 and 2, dog, horse, goat, donkey, hen, cow, crow, owl, peacock; tiger 2, lion 2, cat 2 and crow from files Navin downloaded himself): real recordings from Envato Elements sound effects, licensed for the "Relative Voices" project on 30 Dec 2026, trimmed and volume-levelled. Tap "Animals" in the menu to open the page.
 
 ## Vehicle sounds
 9 vehicles in vehicles/, one sound each: bus and lorry (riding), train (horn), aeroplane (take-off), auto and motorbike (riding), ambulance (siren), helicopter (flying), cycle (bell).
