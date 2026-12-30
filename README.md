@@ -9,7 +9,7 @@ Voice cards so a child can learn to recognise each relative's voice. Each person
 "Animals · மிருகங்கள்" section: 13 sounds in animals-real/ (tiger, lion, elephant, cat, dog, horse, goat, donkey, hen, cow, crow, owl, peacock): real recordings from Envato Elements sound effects, licensed for the "Relative Voices" project on 30 Dec 2026, trimmed and volume-levelled. Tap "Animals" in the menu to open the page.
 
 ## Vehicle sounds
-10 vehicles in vehicles/, each with a heading and its clips one after the other: Riding and Horn for bus, lorry, train, motorbike and ship; Riding and Bell for cycle; Take-off for aeroplane, Riding for auto, Siren for ambulance, Flying for helicopter (16 clips): real recordings from Envato Elements, licensed for the "Relative Voices" project on 30 Dec 2026, trimmed and volume-levelled. Tap "Vehicle sounds" in the menu.
+9 vehicles in vehicles/, one sound each: bus and lorry (riding), train (horn), aeroplane (take-off), auto and motorbike (riding), ambulance (siren), helicopter (flying), cycle (bell).
 
 ## General sounds
 5 clips in general/: lift "Please close the door / கதவை மூடவும்", "Thank you for closing the door", "You have reached the ground floor" (ElevenLabs voice Vanishree), keerai seller call (voice Vennila) and flower seller call (voice Yazhini), made with ElevenLabs eleven_v4 on 29 Dec 2026.
